@@ -1,0 +1,68 @@
+#Rocky BOT 
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rocky's Ghost Zone</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #05080c;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .poster {
+      width: min(100vw, 700px);
+      position: relative;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 0 40px #00d9ff55;
+    }
+
+    .poster img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(
+          to bottom,
+          transparent 60%,
+          rgba(0,0,0,.35)
+        );
+      pointer-events: none;
+    }
+
+    @media (max-width: 600px) {
+      .poster {
+        width: 100%;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="poster">
+    <img src="89.png" alt="Rocky's Ghost Zone">
+    <div class="overlay"></div>
+  </div>
+
+</body>
+</html>
